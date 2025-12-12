@@ -1,0 +1,26 @@
+apiVersion: v1
+entries:
+  port-ocean:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    created: "2025-12-12T14:08:34.465552+01:00"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 16.7.4
+    description: A Helm chart for Port Ocean integrations
+    digest: 7af883e3104fc54ec0a1f28f270edaa701121fe95f3f2d17091e207feea6e786
+    home: https://getport.io/
+    icon: https://port-graphical-assets.s3.eu-west-1.amazonaws.com/Port+Logo.svg
+    maintainers:
+    - email: support@getport.io
+      name: Port
+    name: port-ocean
+    sources:
+    - https://github.com/port-labs/port-ocean
+    type: application
+    urls:
+    - https://davidgrundstrom.github.io/helm-charts/port-ocean-0.11.5.tgz
+    version: 0.11.5
+generated: "2025-12-12T14:08:34.452518+01:00"
